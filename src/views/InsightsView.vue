@@ -1,0 +1,1 @@
+<template><section class="panel insight"><span class="eyebrow">Transparency guidance</span><h2>People should know when an advertisement is political</h2><p>Teams can coordinate sponsor details, targeting information and publication decisions in one place.</p></section></template>
